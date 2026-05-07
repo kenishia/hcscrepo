@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<zosConnectApi xmlns="http://www.ibm.com/zosConnect/2.0/zosConnectApi" id="hcscapi0507">
+    <apiSpec title="hcscapi0507" basePath="/hcscapi0507" description="" version="1.0.0">
+        <path relativePath="/patient/{patientNum}">
+            <method type="GET" zosConnectServiceRef="findPatient0612" httpXformFile="api/patient/{patientNum}/GET/mapping.xml" operationId="getFindPatient0612"></method>
+        </path>
+        <apiDoc docType="SWAGGER">api-docs/swagger.json</apiDoc>
+    </apiSpec>
+</zosConnectApi>
